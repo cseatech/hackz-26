@@ -27,8 +27,8 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
   },
   {
     id: 'finalists-announced',
-    dateStr: '28-11-2026',
-    shortDate: 'DEC 31',
+    dateStr: '07-01-2027',
+    shortDate: 'FIRST WEEK OF JAN',
     title: 'Shortlisted Finalists Announcement',
     description: 'The list of finalists advancing to Round 2 will be announced. These teams have impressed the judges with their ideation and will proceed to tackle more complex challenges in the final round.',
     status: 'completed',
